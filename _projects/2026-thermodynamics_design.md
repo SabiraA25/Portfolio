@@ -5,7 +5,7 @@ description: Final project redesigning automobile air-conditioning system using 
 technologies:
   - written thermodynamics calculations
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
+image: /assets/images/thermo_portfolio-pg1.png
 imagealt: Thermodynamics portfolio project calculation, results, and discussion.
 ---
 
